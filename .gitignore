@@ -18,3 +18,5 @@ target
 
 # Jazzer
 .cifuzz-corpus
+
+.mvn/wrapper/maven-wrapper.jar
